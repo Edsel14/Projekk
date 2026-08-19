@@ -241,6 +241,86 @@
             color: var(--white);
         }
 
+        /* --- OUR STORY (CHAT) SECTION --- */
+        #our-story {
+            background-color: #fcfcfc;
+        }
+        
+        .chat-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: #e5ddd5 url('https://www.transparenttextures.com/patterns/cream-paper.png');
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            height: 600px;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            text-align: left;
+        }
+
+        .chat-info {
+            align-self: center;
+            background: rgba(255,255,255,0.7);
+            color: #555;
+            font-size: 0.75rem;
+            padding: 5px 12px;
+            border-radius: 10px;
+            margin-bottom: 10px;
+            text-align: center;
+            box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+        }
+
+        .chat-msg {
+            max-width: 80%;
+            padding: 8px 12px;
+            border-radius: 12px;
+            font-size: 0.9rem;
+            position: relative;
+            line-height: 1.4;
+            box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+            word-wrap: break-word;
+        }
+
+        .chat-hunaif {
+            align-self: flex-end;
+            background-color: #E8F5E9; /* Elegan light green untuk pengirim */
+            border-top-right-radius: 0;
+        }
+
+        .chat-faiza {
+            align-self: flex-start;
+            background-color: var(--white);
+            border-top-left-radius: 0;
+        }
+
+        .chat-name {
+            display: block;
+            font-size: 0.75rem;
+            font-weight: 600;
+            margin-bottom: 3px;
+        }
+
+        .chat-hunaif .chat-name { color: #2E7D32; }
+        .chat-faiza .chat-name { color: var(--navy); }
+
+        .chat-time {
+            display: inline-block;
+            font-size: 0.65rem;
+            color: #888;
+            margin-top: 4px;
+            float: right;
+            margin-left: 10px;
+        }
+        
+        .chat-action {
+            color: #888;
+            font-style: italic;
+        }
+
         /* --- EVENTS SECTION --- */
         #events {
             background-color: var(--navy);
@@ -494,6 +574,11 @@
             border-radius: 10px;
         }
 
+        /* Custom Scrollbar for Chat */
+        .chat-container::-webkit-scrollbar-track {
+            background: #e5ddd5;
+        }
+
     </style>
 </head>
 <body>
@@ -560,6 +645,135 @@
                     <p class="parents">Putri dari Bapak Fulan & Ibu Fulanah</p>
                     <a href="https://instagram.com" target="_blank" class="btn-ig"><i class="fab fa-instagram"></i> @faiza_ig</a>
                 </div>
+            </div>
+        </section>
+
+        <!-- 3.5. KISAH KAMI (CHAT LOG) -->
+        <section id="our-story" class="section-padding">
+            <h2 class="section-title">Awal Mula Kisah Kami</h2>
+            <p style="max-width: 600px; margin: 0 auto 30px; color: #666; line-height: 1.8;">
+                Semuanya bermula dari obrolan sederhana. Sebuah percakapan yang mungkin biasa saja, namun mengantarkan kami pada kebersamaan yang tak pernah kami sangka.
+            </p>
+            
+            <div class="chat-container observe-me">
+                <div class="chat-info">
+                    <i class="fas fa-lock" style="font-size: 0.6rem;"></i> Messages and calls are end-to-end encrypted. No one outside of this chat, not even WhatsApp, can read or listen to them.
+                </div>
+                
+                <div class="chat-msg chat-hunaif"><span class="chat-name">Hunaif</span>bisa bisanya nih anak bilang kek gitu di depan murid lain<span class="chat-time">2:39 PM</span></div>
+                <div class="chat-msg chat-hunaif"><span class="chat-name">Hunaif</span>kena karma jadinya gw<span class="chat-time">2:39 PM</span></div>
+                
+                <div class="chat-msg chat-faiza"><span class="chat-name">Faiza</span>ANG ANG ANG<span class="chat-time">3:41 PM</span></div>
+                <div class="chat-msg chat-faiza"><span class="chat-name">Faiza</span>Sukur<span class="chat-time">3:41 PM</span></div>
+                
+                <div class="chat-msg chat-hunaif"><span class="chat-name">Hunaif</span>digodain gegara lu<span class="chat-time">3:42 PM</span></div>
+                <div class="chat-msg chat-hunaif"><span class="chat-name">Hunaif</span>bangk<span class="chat-time">3:42 PM</span></div>
+                
+                <div class="chat-msg chat-faiza"><span class="chat-name">Faiza</span>AKAKAKAKAKAKAKAK<span class="chat-time">3:44 PM</span></div>
+                <div class="chat-msg chat-faiza"><span class="chat-name">Faiza</span>GA TANGGUNG JAWAB AKU SIH<span class="chat-time">3:44 PM</span></div>
+                
+                <div class="chat-msg chat-hunaif"><span class="chat-name">Hunaif</span>ya kamu lah<span class="chat-time">3:44 PM</span></div>
+                <div class="chat-msg chat-hunaif"><span class="chat-name">Hunaif</span>tiba tiba bilang di masjid "hunaif katanya sakit"<span class="chat-time">3:45 PM</span></div>
+                <div class="chat-msg chat-hunaif"><span class="chat-name">Hunaif</span>ah males jadinya ke sekolah<span class="chat-time">3:45 PM</span></div>
+                
+                <div class="chat-msg chat-faiza"><span class="chat-name">Faiza</span>AKAKAKAK KAWUS<span class="chat-time">3:45 PM</span></div>
+                
+                <div class="chat-msg chat-hunaif"><span class="chat-name">Hunaif</span>tanggung jawab lah hiks hiks<span class="chat-time">3:45 PM</span></div>
+                
+                <div class="chat-msg chat-faiza"><span class="chat-name">Faiza</span>Males<span class="chat-time">3:46 PM</span></div>
+                
+                <div class="chat-msg chat-hunaif"><span class="chat-name">Hunaif</span>idih<span class="chat-time">3:47 PM</span></div>
+                <div class="chat-msg chat-hunaif"><span class="chat-name">Hunaif</span>bilangin Fais lu<span class="chat-time">3:47 PM</span></div>
+                
+                <div class="chat-msg chat-faiza"><span class="chat-name">Faiza</span>Sok aja<span class="chat-time">3:47 PM</span></div>
+                
+                <div class="chat-msg chat-hunaif"><span class="chat-name">Hunaif</span>ilang bocah nya<span class="chat-time">3:48 PM</span></div>
+                
+                <div class="chat-msg chat-faiza"><span class="chat-name">Faiza</span><span class="chat-action"><i class="fas fa-microphone"></i> Voice message omitted</span><span class="chat-time">3:50 PM</span></div>
+                
+                <div class="chat-msg chat-hunaif"><span class="chat-name">Hunaif</span><span class="chat-action"><i class="fas fa-microphone"></i> Voice message omitted</span><span class="chat-time">3:51 PM</span></div>
+                
+                <div class="chat-msg chat-faiza"><span class="chat-name">Faiza</span><span class="chat-action"><i class="fas fa-microphone"></i> Voice message omitted</span><span class="chat-time">3:51 PM</span></div>
+                
+                <div class="chat-msg chat-hunaif"><span class="chat-name">Hunaif</span><span class="chat-action"><i class="fas fa-microphone"></i> Voice message omitted</span><span class="chat-time">3:52 PM</span></div>
+                
+                <div class="chat-msg chat-faiza"><span class="chat-name">Faiza</span>Lagi di planet jupiter<span class="chat-time">3:52 PM</span></div>
+                
+                <div class="chat-msg chat-hunaif"><span class="chat-name">Hunaif</span><span class="chat-action"><i class="fas fa-microphone"></i> Voice message omitted</span><span class="chat-time">3:53 PM</span></div>
+                
+                <div class="chat-msg chat-faiza"><span class="chat-name">Faiza</span>HAH?<span class="chat-time">3:53 PM</span></div>
+                
+                <div class="chat-msg chat-hunaif"><span class="chat-name">Hunaif</span><span class="chat-action"><i class="fas fa-microphone"></i> Voice message omitted</span><span class="chat-time">3:53 PM</span></div>
+                
+                <div class="chat-msg chat-faiza"><span class="chat-name">Faiza</span><span class="chat-action"><i class="fas fa-microphone"></i> Voice message omitted</span><span class="chat-time">3:54 PM</span></div>
+                
+                <div class="chat-msg chat-hunaif"><span class="chat-name">Hunaif</span><span class="chat-action"><i class="fas fa-microphone"></i> Voice message omitted</span><span class="chat-time">3:54 PM</span></div>
+                
+                <div class="chat-msg chat-faiza"><span class="chat-name">Faiza</span><span class="chat-action"><i class="fas fa-microphone"></i> Voice message omitted</span><span class="chat-time">3:54 PM</span></div>
+                
+                <div class="chat-msg chat-hunaif"><span class="chat-name">Hunaif</span><span class="chat-action"><i class="fas fa-sticky-note"></i> Sticker omitted</span><span class="chat-time">3:55 PM</span></div>
+                
+                <div class="chat-msg chat-faiza"><span class="chat-name">Faiza</span>Akakakaka<span class="chat-time">3:55 PM</span></div>
+                <div class="chat-msg chat-faiza"><span class="chat-name">Faiza</span>Canda sih<span class="chat-time">3:55 PM</span></div>
+                
+                <div class="chat-msg chat-hunaif"><span class="chat-name">Hunaif</span>males jadinya gw<span class="chat-time">3:56 PM</span></div>
+                
+                <div class="chat-msg chat-faiza"><span class="chat-name">Faiza</span>Ah maaf sihhh<span class="chat-time">3:56 PM</span></div>
+                
+                <div class="chat-msg chat-hunaif"><span class="chat-name">Hunaif</span>ditanya bener bener bawaannya canda mulu<span class="chat-time">3:56 PM</span></div>
+                <div class="chat-msg chat-hunaif"><span class="chat-name">Hunaif</span>iye<span class="chat-time">3:56 PM</span></div>
+                
+                <div class="chat-msg chat-faiza"><span class="chat-name">Faiza</span>Iya iya<span class="chat-time">3:56 PM</span></div>
+                <div class="chat-msg chat-faiza"><span class="chat-name">Faiza</span>Lagi di dalem<span class="chat-time">3:56 PM</span></div>
+                
+                <div class="chat-msg chat-hunaif"><span class="chat-name">Hunaif</span>ngga ngeliat<span class="chat-time">3:56 PM</span></div>
+                
+                <div class="chat-msg chat-faiza"><span class="chat-name">Faiza</span><span class="chat-action"><i><i class="fas fa-ban"></i> This message was deleted</i></span><span class="chat-time">3:57 PM</span></div>
+                <div class="chat-msg chat-faiza"><span class="chat-name">Faiza</span>Emang kau udh plng?<span class="chat-time">3:57 PM</span></div>
+                
+                <div class="chat-msg chat-hunaif"><span class="chat-name">Hunaif</span>belum<span class="chat-time">3:58 PM</span></div>
+                <div class="chat-msg chat-hunaif"><span class="chat-name">Hunaif</span>lagi duduk<span class="chat-time">3:58 PM</span></div>
+                
+                <div class="chat-msg chat-faiza"><span class="chat-name">Faiza</span>Tau di masjid 🗿🗿<span class="chat-time">3:58 PM</span></div>
+                
+                <div class="chat-msg chat-hunaif"><span class="chat-name">Hunaif</span>hehehe<span class="chat-time">3:59 PM</span></div>
+                
+                <div class="chat-msg chat-faiza"><span class="chat-name">Faiza</span>Huuuu🗿🗿🗿<span class="chat-time">3:59 PM</span></div>
+                
+                <div class="chat-msg chat-hunaif"><span class="chat-name">Hunaif</span>bay gw pulang duluan<span class="chat-time">3:59 PM</span></div>
+                <div class="chat-msg chat-hunaif"><span class="chat-name">Hunaif</span>wkwkwk<span class="chat-time">3:59 PM</span></div>
+                
+                <div class="chat-msg chat-faiza"><span class="chat-name">Faiza</span>Ok hati hati bro<span class="chat-time">4:00 PM</span></div>
+                
+                <div class="chat-msg chat-hunaif"><span class="chat-name">Hunaif</span>belum dijemput kasian deloh<span class="chat-time">4:00 PM</span></div>
+                <div class="chat-msg chat-hunaif"><span class="chat-name">Hunaif</span>iye<span class="chat-time">4:00 PM</span></div>
+                
+                <div class="chat-msg chat-faiza"><span class="chat-name">Faiza</span>Biarin<span class="chat-time">4:00 PM</span></div>
+                
+                <div class="chat-msg chat-hunaif"><span class="chat-name">Hunaif</span>kudunya kau bilangin ke pacarmu<span class="chat-time">4:00 PM</span></div>
+                
+                <div class="chat-msg chat-faiza"><span class="chat-name">Faiza</span>SOK AE<span class="chat-time">4:00 PM</span></div>
+                
+                <div class="chat-msg chat-hunaif"><span class="chat-name">Hunaif</span>kau yang bilang aneh<span class="chat-time">4:00 PM</span></div>
+                
+                <div class="chat-msg chat-faiza"><span class="chat-name">Faiza</span>Ya sok bilang aja ke org nya<span class="chat-time">4:01 PM</span></div>
+                
+                <div class="chat-msg chat-hunaif"><span class="chat-name">Hunaif</span>dih<span class="chat-time">4:01 PM</span></div>
+                <div class="chat-msg chat-hunaif"><span class="chat-name">Hunaif</span>eh Fais dah pulang ya<span class="chat-time">4:01 PM</span></div>
+                
+                <div class="chat-msg chat-faiza"><span class="chat-name">Faiza</span>Belum keknya<span class="chat-time">4:01 PM</span></div>
+                
+                <div class="chat-msg chat-hunaif"><span class="chat-name">Hunaif</span>gw tungguin di masjid ngga muncul muncul orangnya<span class="chat-time">4:01 PM</span></div>
+                <div class="chat-msg chat-hunaif"><span class="chat-name">Hunaif</span>ko tau<span class="chat-time">4:01 PM</span></div>
+                
+                <div class="chat-msg chat-faiza"><span class="chat-name">Faiza</span>Ya  mungkin aja<span class="chat-time">4:02 PM</span></div>
+                
+                <div class="chat-msg chat-hunaif"><span class="chat-name">Hunaif</span>🤔<span class="chat-time">4:02 PM</span></div>
+                <div class="chat-msg chat-hunaif"><span class="chat-name">Hunaif</span>gw mau ngobrol padahal sama pais<span class="chat-time">4:02 PM</span></div>
+                <div class="chat-msg chat-hunaif"><span class="chat-name">Hunaif</span>woi lain kali di masjid ngga usah nyapa napa<span class="chat-time">4:02 PM</span></div>
+                <div class="chat-msg chat-hunaif"><span class="chat-name">Hunaif</span>bahaya<span class="chat-time">4:02 PM</span></div>
+                <div class="chat-msg chat-hunaif"><span class="chat-name">Hunaif</span>bisa di sp 3 gw<span class="chat-time">4:02 PM</span></div>
+                <div class="chat-msg chat-hunaif"><span class="chat-name">Hunaif</span>pura pura kaga kenal aja<span class="chat-time">4:03 PM</span></div>
             </div>
         </section>
 
